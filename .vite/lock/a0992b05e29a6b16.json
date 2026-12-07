@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "D:/REACT/Inventory-Management-System",
+  "configFile": null,
+  "mode": "development",
+  "pid": 29668,
+  "startTime": "win32:639322616431326623",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
