@@ -1,0 +1,400 @@
+
+/* =====================================
+   Suppliers
+===================================== */
+
+.suppliers-page {
+    width: 100%;
+    padding: 18px 27px;
+    background: var(--body-bg);
+    color: var(--body-color);
+    font-size: var(--font-size);
+}
+
+
+/* =====================================
+   Summary Cards
+===================================== */
+
+.suppliers-summary {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 19px;
+}
+
+.suppliers-summary-card {
+    position: relative;
+    min-width: 0;
+    min-height: 146px;
+    padding: 22px 21px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    box-shadow: 0 2px 7px rgba(15, 23, 42, 0.07);
+}
+
+.suppliers-summary-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.suppliers-summary-content > span {
+    margin-bottom: 11px;
+    color: var(--text-muted);
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.suppliers-summary-content h2 {
+    margin: 0 0 7px;
+    color: var(--body-color);
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.8px;
+    white-space: nowrap;
+}
+
+.suppliers-summary-content p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+
+/* =====================================
+   Summary Icons
+===================================== */
+
+.suppliers-summary-icon {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+}
+
+.suppliers-summary-icon svg {
+    width: 22px;
+    height: 22px;
+    stroke-width: 2;
+}
+
+.suppliers-summary-icon.green {
+    background: color-mix(in srgb, var(--status-positive) 15%, white);
+    color: var(--status-positive);
+}
+
+.suppliers-summary-icon.blue {
+    background: color-mix(in srgb, var(--status-info) 13%, white);
+    color: var(--status-info);
+}
+
+.suppliers-summary-icon.orange {
+    background: color-mix(in srgb, var(--status-warning) 15%, white);
+    color: var(--status-warning);
+}
+
+.suppliers-summary-icon.red {
+    background: color-mix(in srgb, var(--status-danger) 13%, white);
+    color: var(--status-danger);
+}
+
+
+/* =====================================
+   Main Suppliers Content
+===================================== */
+
+.suppliers-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 330px;
+    gap: 19px;
+    align-items: stretch;
+}
+
+
+/* =====================================
+   Supplier Table Section
+===================================== */
+
+.suppliers-table-section,
+.suppliers-actions-section {
+    min-width: 0;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    box-shadow: 0 2px 7px rgba(15, 23, 42, 0.07);
+}
+
+.suppliers-table-section {
+    padding: 21px 20px;
+}
+
+
+/* =====================================
+   Table Toolbar
+===================================== */
+
+.suppliers-table-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 12px;
+}
+
+.suppliers-search {
+    flex: 1;
+    min-width: 0;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 17px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 11px;
+    transition: border-color 0.2s ease;
+}
+
+.suppliers-search:focus-within {
+    border-color: var(--button-bg);
+}
+
+.suppliers-search-icon {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    color: var(--text-muted);
+    stroke-width: 1.8;
+}
+
+.suppliers-search input {
+    width: 100%;
+    min-width: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--body-color);
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.suppliers-search input::placeholder {
+    color: var(--text-muted);
+}
+
+.suppliers-filter-btn,
+.suppliers-export-btn {
+    height: 44px;
+    padding: 0 17px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 11px;
+    color: var(--body-color);
+    font-size: 15px;
+    font-family: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.2s ease;
+}
+
+.suppliers-filter-btn:hover,
+.suppliers-export-btn:hover {
+    background: var(--card-subtle);
+    border-color: var(--button-bg);
+}
+
+
+/* =====================================
+   Supplier Table
+===================================== */
+
+.suppliers-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.suppliers-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.suppliers-table thead {
+    background: var(--table-heading-bg);
+}
+
+.suppliers-table th {
+    height: 44px;
+    padding: 0 12px;
+    color: var(--table-heading-color);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.suppliers-table td {
+    height: 50px;
+    padding: 0 12px;
+    color: var(--body-color);
+    font-size: 15px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.suppliers-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.suppliers-table tbody tr:hover {
+    background: var(--card-subtle);
+}
+
+
+/* =====================================
+   Overdue Amount
+===================================== */
+
+.supplier-overdue {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 11px;
+    border-radius: 20px;
+    background: color-mix(in srgb, var(--status-danger) 13%, white);
+    color: var(--status-danger);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* =====================================
+   Actions Section
+===================================== */
+
+.suppliers-actions-section {
+    padding: 21px 20px;
+}
+
+.suppliers-actions-section h3 {
+    margin: 1px 0 16px;
+    color: var(--body-color);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.suppliers-action-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.suppliers-action-btn {
+    width: 100%;
+    min-height: 48px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    color: var(--body-color);
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.suppliers-action-btn:hover {
+    background: var(--card-subtle);
+    border-color: var(--button-bg);
+    color: var(--button-bg);
+}
+
+
+/* =====================================
+   Responsive Design
+===================================== */
+
+@media (max-width: 1200px) {
+
+    .suppliers-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .suppliers-content {
+        grid-template-columns: minmax(0, 1fr) 280px;
+    }
+
+}
+
+@media (max-width: 991px) {
+
+    .suppliers-content {
+        grid-template-columns: 1fr;
+    }
+
+    .suppliers-actions-section {
+        min-height: auto;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .suppliers-page {
+        padding: 14px;
+    }
+
+    .suppliers-summary {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .suppliers-summary-card {
+        min-height: 130px;
+    }
+
+    .suppliers-summary-content h2 {
+        font-size: 29px;
+    }
+
+    .suppliers-table-section,
+    .suppliers-actions-section {
+        padding: 15px;
+    }
+
+    .suppliers-table-toolbar {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .suppliers-search {
+        flex-basis: 100%;
+    }
+
+    .suppliers-filter-btn,
+    .suppliers-export-btn {
+        flex: 1;
+    }
+
+    .suppliers-table th,
+    .suppliers-table td {
+        padding: 0 10px;
+        font-size: 13px;
+    }
+
+}

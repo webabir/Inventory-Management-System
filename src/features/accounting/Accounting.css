@@ -131,8 +131,7 @@
 }
 
 .accounting-transactions {
-    min-height: 530px;
-    padding: 21px 20px;
+   padding: 21px 20px;
 }
 
 
@@ -284,8 +283,7 @@
 ===================================== */
 
 .accounting-statements {
-    min-height: 530px;
-    padding: 21px 20px;
+   padding: 21px 20px;
 }
 
 .accounting-statements h3 {
