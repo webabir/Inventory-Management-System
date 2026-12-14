@@ -1,0 +1,401 @@
+/* ================================
+   CUSTOMERS & LOYALTY PAGE
+================================ */
+
+.customers-page {
+  width: 100%;
+  padding: 18px 27px;
+  font-size: var(--font-size);
+  color: var(--body-color);
+  box-sizing: border-box;
+}
+
+/* ================================
+   SUMMARY CARDS
+================================ */
+
+.customers-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 19px;
+}
+
+.customer-summary-card {
+  min-width: 0;
+  min-height: 146px;
+  padding: 22px 21px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+  box-sizing: border-box;
+}
+
+.customer-summary-info {
+  min-width: 0;
+}
+
+.customer-summary-info span {
+  display: block;
+  color: var(--text-muted);
+  font-size: 15px;
+  font-weight: 400;
+  margin-bottom: 9px;
+}
+
+.customer-summary-info h3 {
+  color: var(--body-color);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 7px;
+  letter-spacing: -0.5px;
+}
+
+.customer-summary-info p {
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.customer-summary-icon {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.customer-summary-icon.green {
+  color: #0f806b;
+  background: #d9f3eb;
+}
+
+.customer-summary-icon.blue {
+  color: #2563eb;
+  background: #e5edff;
+}
+
+.customer-summary-icon.orange {
+  color: #d97706;
+  background: #fff1d8;
+}
+
+.customer-summary-icon.red {
+  color: #dc2626;
+  background: #fde7e9;
+}
+
+/* ================================
+   MAIN CONTENT LAYOUT
+================================ */
+
+.customers-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 19px;
+  align-items: stretch;
+}
+
+/* ================================
+   CUSTOMER TABLE PANEL
+================================ */
+
+.customers-table-panel {
+  min-width: 0;
+  padding: 21px 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+  box-sizing: border-box;
+}
+
+/* ================================
+   TOOLBAR
+================================ */
+
+.customers-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 12px;
+}
+
+.customers-search {
+  height: 44px;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 15px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 11px;
+  color: var(--text-muted);
+  box-sizing: border-box;
+}
+
+.customers-search svg {
+  flex-shrink: 0;
+  color: var(--text-muted);
+}
+
+.customers-search input {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--body-color);
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.customers-search input::placeholder {
+  color: var(--text-muted);
+  opacity: 1;
+}
+
+.customers-outline-btn {
+  min-height: 44px;
+  padding: 0 17px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  flex-shrink: 0;
+  border: 1px solid var(--border-color);
+  border-radius: 11px;
+  background: var(--card-bg);
+  color: var(--body-color);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.customers-outline-btn:hover {
+  background: var(--card-subtle);
+  border-color: #cbd5e1;
+}
+
+.customers-outline-btn svg {
+  flex-shrink: 0;
+}
+
+.customers-outline-btn span {
+  font-size: 13px;
+}
+
+/* ================================
+   CUSTOMER TABLE
+================================ */
+
+.customers-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.customers-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.customers-table thead {
+  background: var(--table-heading-bg);
+}
+
+.customers-table th {
+  height: 44px;
+  padding: 0 12px;
+  color: var(--table-heading-color);
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.customers-table td {
+  height: 53px;
+  padding: 0 12px;
+  color: var(--body-color);
+  font-size: 15px;
+  font-weight: 400;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.customers-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.customers-table tbody tr:hover {
+  background: var(--card-subtle);
+}
+
+.customer-due-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 11px;
+  border-radius: 20px;
+  background: #fff1d6;
+  color: #a16207;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ================================
+   LOYALTY PANEL
+================================ */
+
+.loyalty-panel {
+  min-width: 0;
+  padding: 21px 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+  box-sizing: border-box;
+}
+
+.loyalty-panel h3 {
+  margin: 0 0 17px;
+  color: var(--body-color);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.loyalty-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.loyalty-action-btn {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--card-bg);
+  color: var(--body-color);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.loyalty-action-btn:hover {
+  background: var(--card-subtle);
+  border-color: #cbd5e1;
+}
+
+.loyalty-action-btn svg {
+  display: none;
+  flex-shrink: 0;
+}
+
+/* ================================
+   RESPONSIVE - 1200px
+================================ */
+
+@media (max-width: 1200px) {
+  .customers-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .customers-content {
+    grid-template-columns: minmax(0, 1fr) 280px;
+  }
+}
+
+/* ================================
+   RESPONSIVE - 991px
+================================ */
+
+@media (max-width: 991px) {
+  .customers-content {
+    grid-template-columns: 1fr;
+  }
+
+  .customers-table-panel,
+  .loyalty-panel {
+    min-height: auto;
+  }
+
+  .loyalty-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ================================
+   RESPONSIVE - 600px
+================================ */
+
+@media (max-width: 600px) {
+  .customers-page {
+    padding: 14px;
+  }
+
+  .customers-summary {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .customer-summary-card {
+    min-height: 130px;
+    padding: 18px;
+  }
+
+  .customer-summary-info h3 {
+    font-size: 29px;
+  }
+
+  .customers-table-panel,
+  .loyalty-panel {
+    padding: 15px;
+  }
+
+  .customers-toolbar {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .customers-search {
+    flex: 1 1 100%;
+  }
+
+  .customers-outline-btn {
+    flex: 1;
+  }
+
+  .customers-table {
+    min-width: 650px;
+  }
+
+  .loyalty-actions {
+    grid-template-columns: 1fr;
+  }
+}
