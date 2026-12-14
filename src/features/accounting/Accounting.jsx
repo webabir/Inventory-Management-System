@@ -1,14 +1,11 @@
-
-import './Accounting.css';
-import { Wallet, Receipt, TrendingUp, FileText } from 'lucide-react';
+import "./Accounting.css";
+import { Wallet, Receipt, TrendingUp, FileText } from "lucide-react";
 
 export default function Accounting() {
   return (
     <div className="accounting-page">
-
       {/* Summary Cards */}
       <div className="accounting-summary">
-
         <div className="accounting-summary-card">
           <div className="summary-card-content">
             <span>Revenue (Month)</span>
@@ -52,42 +49,28 @@ export default function Accounting() {
             <FileText size={22} strokeWidth={2} />
           </div>
         </div>
-
       </div>
-
 
       {/* Main Accounting Content */}
       <div className="accounting-content">
-
         {/* Transactions */}
         <div className="accounting-transactions">
-
           <div className="accounting-table-toolbar">
-
             <div className="accounting-search">
               <i className="search-icon"></i>
-              <input
-                type="text"
-                placeholder="Search account / date"
-              />
+              <input type="text" placeholder="Search account / date" />
             </div>
 
             <button className="accounting-filter-btn">
               Filter <span>⌄</span>
             </button>
 
-            <button className="accounting-export-btn">
-              Export
-            </button>
-
+            <button className="accounting-export-btn">Export</button>
           </div>
-
 
           {/* Transaction Table */}
           <div className="accounting-table-wrapper">
-
             <table className="accounting-table">
-
               <thead>
                 <tr>
                   <th>DATE</th>
@@ -99,7 +82,6 @@ export default function Accounting() {
               </thead>
 
               <tbody>
-
                 <tr>
                   <td>07 Dec</td>
                   <td>Sales</td>
@@ -131,45 +113,30 @@ export default function Accounting() {
                   <td>৳ 1,00,000</td>
                   <td>—</td>
                 </tr>
-
               </tbody>
-
             </table>
-
           </div>
-
         </div>
-
 
         {/* Statements */}
         <div className="accounting-statements">
-
           <h3>Statements</h3>
 
           <div className="accounting-statement-list">
-
             <button className="accounting-statement-btn">
               Profit &amp; Loss
             </button>
 
-            <button className="accounting-statement-btn">
-              Balance Sheet
-            </button>
+            <button className="accounting-statement-btn">Balance Sheet</button>
 
             <button className="accounting-statement-btn">
               VAT / Mushak Report
             </button>
 
-            <button className="accounting-statement-btn">
-              Expense Entry
-            </button>
-
+            <button className="accounting-statement-btn">Expense Entry</button>
           </div>
-
         </div>
-
       </div>
-
     </div>
   );
 }

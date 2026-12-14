@@ -1,19 +1,11 @@
-
-import './HrPayroll.css';
-import {
-  Users,
-  UserCheck,
-  Wallet,
-  Clock
-} from 'lucide-react';
+import "./HrPayroll.css";
+import { Users, UserCheck, Wallet, Clock } from "lucide-react";
 
 export default function HrPayroll() {
   return (
     <div className="hr-payroll-page">
-
       {/* Summary Cards */}
       <div className="hr-summary">
-
         {/* Employees */}
         <div className="hr-summary-card">
           <div className="hr-summary-content">
@@ -65,44 +57,30 @@ export default function HrPayroll() {
             <Clock size={22} strokeWidth={2} />
           </div>
         </div>
-
       </div>
-
 
       {/* Main HR Content */}
       <div className="hr-content">
-
         {/* Employee Table */}
         <div className="hr-employee-section">
-
           {/* Toolbar */}
           <div className="hr-table-toolbar">
-
             <div className="hr-search">
               <i className="hr-search-icon"></i>
 
-              <input
-                type="text"
-                placeholder="Search employee"
-              />
+              <input type="text" placeholder="Search employee" />
             </div>
 
             <button className="hr-filter-btn">
               Filter <span>⌄</span>
             </button>
 
-            <button className="hr-export-btn">
-              Export
-            </button>
-
+            <button className="hr-export-btn">Export</button>
           </div>
-
 
           {/* Employee Table */}
           <div className="hr-table-wrapper">
-
             <table className="hr-employee-table">
-
               <thead>
                 <tr>
                   <th>EMPLOYEE</th>
@@ -115,16 +93,13 @@ export default function HrPayroll() {
               </thead>
 
               <tbody>
-
                 <tr>
                   <td>A. Hossain</td>
                   <td>Cashier</td>
                   <td>Main</td>
                   <td>Morning</td>
                   <td>
-                    <span className="hr-status present">
-                      Present
-                    </span>
+                    <span className="hr-status present">Present</span>
                   </td>
                   <td>৳ 15,000</td>
                 </tr>
@@ -135,9 +110,7 @@ export default function HrPayroll() {
                   <td>Main</td>
                   <td>Full</td>
                   <td>
-                    <span className="hr-status present">
-                      Present
-                    </span>
+                    <span className="hr-status present">Present</span>
                   </td>
                   <td>৳ 32,000</td>
                 </tr>
@@ -148,9 +121,7 @@ export default function HrPayroll() {
                   <td>Branch 2</td>
                   <td>Evening</td>
                   <td>
-                    <span className="hr-status late">
-                      Late
-                    </span>
+                    <span className="hr-status late">Late</span>
                   </td>
                   <td>৳ 18,000</td>
                 </tr>
@@ -161,51 +132,30 @@ export default function HrPayroll() {
                   <td>Branch 3</td>
                   <td>Morning</td>
                   <td>
-                    <span className="hr-status absent">
-                      Absent
-                    </span>
+                    <span className="hr-status absent">Absent</span>
                   </td>
                   <td>৳ 15,000</td>
                 </tr>
-
               </tbody>
-
             </table>
-
           </div>
-
         </div>
-
 
         {/* Actions Panel */}
         <div className="hr-actions-section">
-
           <h3>Actions</h3>
 
           <div className="hr-action-list">
+            <button className="hr-action-btn">Mark Attendance</button>
 
-            <button className="hr-action-btn">
-              Mark Attendance
-            </button>
+            <button className="hr-action-btn">Run Payroll</button>
 
-            <button className="hr-action-btn">
-              Run Payroll
-            </button>
+            <button className="hr-action-btn">Leave Requests</button>
 
-            <button className="hr-action-btn">
-              Leave Requests
-            </button>
-
-            <button className="hr-action-btn">
-              Cashier Sales Report
-            </button>
-
+            <button className="hr-action-btn">Cashier Sales Report</button>
           </div>
-
         </div>
-
       </div>
-
     </div>
   );
 }
