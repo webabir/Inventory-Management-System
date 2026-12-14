@@ -2,7 +2,7 @@ import { Routes, Route } from "react-router-dom";
 import DashboardLayout from './../components/layouts/DashboardLayout.jsx';
 
 import Dashboard from './../features/dashboard/Dashboard';
-import PosBilling from "./../features/PosBilling/PosBilling";
+import PosBilling from "./../features/posBilling/PosBilling";
 import SalesReturns from "./../features/salesReturn/SalesReturn";
 import Purchases from "./../features/purchasesGrn/PurchasesGrn";
 import Inventory from "./../features/inventory/Inventory";
