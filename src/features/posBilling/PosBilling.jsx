@@ -196,51 +196,51 @@ export default function PosBilling() {
     };
 
   const handleCompleteOrder = () => {
-    if (invoiceItems.length === 0) return;
+    if (invoiceItems.length === 0 || paymentReceivedAmount === 0) return;
   
-  const nextSeq = invoiceSeq + 1;
-  const invoiceNo = generateInvoiceNo(nextSeq); 
+    const nextSeq = invoiceSeq + 1;
+    const invoiceNo = generateInvoiceNo(nextSeq); 
 
-setInvoiceSeq(nextSeq);
+    setInvoiceSeq(nextSeq);
 
-    const invoicePayload = {
-      invoiceNo: invoiceNo,
-      createdAt: new Date().toISOString(),
-      items: invoiceItems,
-      summary: {
-        subTotal,
-        totalDiscount,
-        taxableAmount,
-        vatPercent,
-        vatAmount,
-        grandTotal: total,
-        paymentReceived: totalPaidAmount,
-        cashReceived:
-          paymentMethod === "Cash" || paymentMethod === "Split"
-            ? numericCash
-            : 0,
-        digitalReceived:
-          paymentMethod === "Split"
-            ? numericSplitOther
-            : paymentMethod !== "Cash"
-            ? total
-            : 0,
-        returnAmount,
-        dueAmount,
-        paymentMethod,
-        paymentRef,
-      },
-    };
+      const invoicePayload = {
+        invoiceNo: invoiceNo,
+        createdAt: new Date().toISOString(),
+        items: invoiceItems,
+        summary: {
+          subTotal,
+          totalDiscount,
+          taxableAmount,
+          vatPercent,
+          vatAmount,
+          grandTotal: total,
+          paymentReceived: totalPaidAmount,
+          cashReceived:
+            paymentMethod === "Cash" || paymentMethod === "Split"
+              ? numericCash
+              : 0,
+          digitalReceived:
+            paymentMethod === "Split"
+              ? numericSplitOther
+              : paymentMethod !== "Cash"
+              ? total
+              : 0,
+          returnAmount,
+          dueAmount,
+          paymentMethod,
+          paymentRef,
+        },
+      };
 
-    setLastOrder(invoicePayload);
-    setInvoiceItems([]);
-    resetPaymentFields();
+      setLastOrder(invoicePayload);
+      setInvoiceItems([]);
+      resetPaymentFields();
 
-    setTimeout(() => {
-      window.print();
-    }, 150);
+      setTimeout(() => {
+        window.print();
+      }, 150);
 
-    console.log("Saving Invoice:", invoicePayload);
+      console.log("Saving Invoice:", invoicePayload);
   };
 
   const searchInputRef = useRef(null);
