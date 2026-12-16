@@ -1,0 +1,90 @@
+.receipt-80mm {
+    display: none;
+    font-family: "Courier New", Courier, monospace;
+    color: #000;
+    background: #fff;
+  }
+
+  .pos-barcode-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    margin: 10px 0 5px;
+  }
+  
+  .pos-barcode-box svg {
+    display: block;
+    margin: 0 auto;
+  }
+  
+  .pos-barcode-text {
+    margin-top: 2px;
+    font-size: 10px;
+    text-align: center;
+  }
+
+  @media print {
+    @page {
+      size: 80mm auto;
+      margin: 3mm;
+    }
+  
+    body * {
+      visibility: hidden;
+    }
+  
+    .receipt-80mm,
+    .receipt-80mm * {
+      visibility: visible;
+    }
+  
+    .receipt-80mm {
+      display: block;
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 74mm;
+      font-size: 12px;
+      line-height: 1.35;
+    }
+  
+    .receipt-center {
+      text-align: center;
+    }
+  
+    .receipt-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 6px;
+    }
+  
+    .receipt-divider {
+      border-top: 1px dashed #000;
+      margin: 6px 0;
+    }
+  
+    .receipt-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11px;
+    }
+  
+    .receipt-table th,
+    .receipt-table td {
+      padding: 2px 0;
+      vertical-align: top;
+    }
+  
+    .receipt-table th:last-child,
+    .receipt-table td:last-child {
+      text-align: right;
+    }
+  
+    .receipt-grand-total {
+      font-size: 14px;
+      font-weight: 700;
+    }
+  }
